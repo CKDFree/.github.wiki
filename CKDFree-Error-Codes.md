@@ -61,4 +61,17 @@ The available error codes are as follows:
 | H019 | The 'alcoholCount' value must not be null |
 | H0110 | The 'exerciseRoutine' value is out of range |
 
+## User Service
+| Code | Message |
+| --- | --- |
+| U0 | The 'firstName' must be between 1 - 64 |
+| U1 | The 'lastName' must be between 1 - 64 |
+| U2 | The 'dateOfBirth' must be a ISO8601 string |
+| U3 | The 'sex' is out of range |
+| U4 | The 'ethnicity' is out of range |
+| U5 | The 'height' must be between 1 and 300 |
+| U6 | The 'diet' must be between 1 and 5 |
+| U7 | The 'exerciseRoutine' is out of range |
+| U8 | The 'alcoholAmount' must be greater than 0 |
+| U9 | The 'alcoholPreference' is out of range |
 
