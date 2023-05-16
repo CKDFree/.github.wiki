@@ -22,7 +22,7 @@ The available error codes are as follows:
 | F010 | Invalid test nonce | Occurs when nonce in TestDto is wrong |
 
 ## Health Service
-
+# Clinical Result
 | Code | Message | Meaning |
 | --- | --- | --- |
 | H000 | "The 'egfr' value must be a number" | --- |
@@ -33,6 +33,9 @@ The available error codes are as follows:
 | H005 | "The 'date' value must be a iso string" | --- |
 | H006 | "No value provided for any result" | --- |
 
+# Review
+| Code | Message | Meaning |
+| --- | --- | --- |
 | H010 | 'alcoholCount' value must not be null" | --- |
 | H011 | "The 'alcoholCount' value must not be null" | --- |
 | H012 | "the 'alcoholType' Value is out of range" | --- |
