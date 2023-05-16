@@ -42,24 +42,18 @@ The available error codes are as follows:
 | H001 | The 'acr' value must be a number |
 | H002 | The 'bloodPressure' value must be a number |
 | H003 | The 'bloodGlucose' value must be a number |
-| H004 | The 'date' value must not be null |
-| H005 | The 'date' value must be a iso string |
-| H006 | No value provided for any result |
+| H004 | The 'date' value must be a ISO8601 string |
+| H005 | No value provided for any result |
 
 ### Review
 | Code | Message |
 | --- | --- |
-| H010 | 'alcoholCount' value must not be null |
-| H011 | The 'alcoholCount' value must not be null |
-| H012 | the 'alcoholType' Value is out of range |
-| H013 | The 'smokeAmount' value must not be null |
-| H014 | The 'weight' value must not be null |
-| H015 | The 'weight' value must > 0 |
-| H016 | The 'weight' value must < 1000 |
-| H017 | The 'diet' value must not be null |
-| H018 | The 'diet' value must be between 1 - 5 |
-| H019 | The 'alcoholCount' value must not be null |
-| H0110 | The 'exerciseRoutine' value is out of range |
+| H010 | The 'alcoholCount' value must not be null |
+| H011 | the 'alcoholType' Value is out of range |
+| H012 | The 'smokeAmount' value must not be null |
+| H013 | The 'weight' value must be between 1 - 1000|
+| H014 | The 'diet' value must be between 1 - 5 |
+| H015 | The 'exerciseRoutine' value is out of range |
 
 ## User Service
 | Code | Message |
