@@ -68,9 +68,9 @@ The available error codes are as follows:
 | U7 | The 'exerciseRoutine' is out of range |
 | U8 | The 'alcoholAmount' must be greater than 0 |
 | U9 | The 'alcoholPreference' is out of range |
-
 | U10 | hasKidneyDisease must be True or false |
-| U11 | hasDiabetes must be True or false |
-| U12 | hasCardiovascularDisease must be True or false |
-| U13 | isAlcoholic must be True or false |
-| U14 | isSmoker must be True or false |
+| U11 | hasFamilyHistoryOfKD must be True or false |
+| U12 | hasDiabetes must be True or false |
+| U13 | hasCardiovascularDisease must be True or false |
+| U14 | isAlcoholic must be True or false |
+| U15 | isSmoker must be True or false |
