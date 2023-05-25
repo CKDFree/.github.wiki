@@ -55,6 +55,9 @@ The available error codes are as follows:
 | H014 | The 'diet' value must be between 1 - 5 |
 | H015 | The 'exerciseRoutine' value is out of range |
 
+### Streak
+| H020 | The 'TimezoneOffset' value must not be null |
+
 ## User Service
 | Code | Message |
 | --- | --- |
