@@ -19,6 +19,7 @@ The available error codes are as follows:
 | Code | Message | Meaning |
 | --- | --- | --- |
 | F000 | *Deterimined at runtime* | Failed to read request body |
+| F001 | Validation passed on an invalid body | Validation rules don't meet correct requirements |
 | F010 | Invalid test nonce | Occurs when nonce in TestDto is wrong |
 
 ## Identity Service
