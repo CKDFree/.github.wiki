@@ -78,3 +78,7 @@ The available error codes are as follows:
 | U13 | hasCardiovascularDisease must be True or false |
 | U14 | isAlcoholic must be True or false |
 | U15 | isSmoker must be True or false |
+| U16 | hasHighBloodPressure must be True or false |
+| U17 | The 'weight' must be between 1 and 1000 |
+| U18 | The 'KidneyDiseaseType' is out of range |
+| U19 | The 'CardiovascularDiseaseType' is out of range |
