@@ -33,7 +33,11 @@ The available error codes are as follows:
 | I4 | The 'password' must contain a number |
 | I5 | The 'password' is required |
 | I6 | The 'email' must be a valid email address |
-| I7 | The 'token' is required |
+| I7 | The 'email' is required |
+| I8 | The 'grant_type' must be 'refresh_token' |
+| I9 | The 'token_type_hint' only supports 'refresh_token' |
+| I10 | The 'refresh_token' is required |
+| I11 | The 'code' is required |
 
 ## Health Service
 ### Clinical Result
