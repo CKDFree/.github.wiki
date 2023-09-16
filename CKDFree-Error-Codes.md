@@ -22,8 +22,8 @@ The available error codes are as follows:
 | F001 | Validation passed on an invalid body | Validation rules don't meet correct requirements |
 | F010 | Invalid test nonce | Occurs when nonce in TestDto is wrong |
 
-> [!IMPORTANT]  
-> The use of [Semifinals/Framework](https://github.com/Semifinals/Framework) is deprecated in favour of interacting directly with the Azure Functions SDK. These errors will no longer occur once all microservices are refactored. 
+| :exclamation:  The use of [Semifinals/Framework](https://github.com/Semifinals/Framework) is deprecated   |
+|-----------------------------------------|
 
 ## Identity Service
 
