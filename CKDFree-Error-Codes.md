@@ -22,6 +22,9 @@ The available error codes are as follows:
 | F001 | Validation passed on an invalid body | Validation rules don't meet correct requirements |
 | F010 | Invalid test nonce | Occurs when nonce in TestDto is wrong |
 
+> [!IMPORTANT]  
+> The use of [Semifinals/Framework](https://github.com/Semifinals/Framework) is deprecated in favour of interacting directly with the Azure Functions SDK. These errors will no longer occur once all microservices are refactored. 
+
 ## Identity Service
 
 | Code | Message |
@@ -38,6 +41,14 @@ The available error codes are as follows:
 | I9 | The 'token_type_hint' only supports 'refresh_token' |
 | I10 | The 'refresh_token' is required |
 | I11 | The 'code' is required |
+| I12 | The 'newPassword' must be between 8 and 64 characters long |
+| I13 | The 'newPassword' must contain a capital letter |
+| I14 | The 'newPassword' must contain a lower case letter |
+| I15 | The 'newPassword' must contain a special character |
+| I16 | The 'newPassword' must contain a number |
+| I17 | The 'newPassword' is required |
+| I18 | The 'flag' route value is invalid |
+| I19 | The 'delete' bitfield must contain some items |
 
 ## Health Service
 ### Clinical Result
